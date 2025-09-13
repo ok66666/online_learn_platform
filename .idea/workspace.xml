@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="61577e97-199d-4977-9874-8e3345b8e31a" name="默认更改列表" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_DATA_SOURCES" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+    <option name="HIDDEN_KINDS">
+      <set />
+    </option>
+    <expand />
+    <select />
+  </component>
+  <component name="FavoritesManager">
+    <favorites_list name="xueyuan_parent" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\Maven\apache-maven-3.8.1\repository" />
+        <option name="mavenHome" value="D:/Maven/apache-maven-3.8.1" />
+        <option name="userSettingsFile" value="D:\Maven\apache-maven-3.8.1\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="23JZrs861v4ssuzXAVzvZrzn37l" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="Downloaded.Files.Path.Enabled" value="false" />
+    <property name="Repository.Attach.Annotations" value="false" />
+    <property name="Repository.Attach.JavaDocs" value="false" />
+    <property name="Repository.Attach.Sources" value="false" />
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="project.structure.last.edited" value="模块" />
+    <property name="project.structure.proportion" value="0.15" />
+    <property name="project.structure.side.proportion" value="0.3505747" />
+    <property name="settings.editor.selected.configurable" value="configurable.group.editor" />
+  </component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.edu.eduorder.config" />
+      <recent name="com.edu.educms.config" />
+      <recent name="com.edu.aclservice.config" />
+      <recent name="com.edu.articleservice.config" />
+      <recent name="com.edu.qaservice" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\IdeaIU-2019_x64\project\xueyuan_parent\service\service_qa\src\main\resources" />
+      <recent name="D:\IdeaIU-2019_x64\project\xueyuan_parent\service\service_article\src\main\java\com\edu\articleservice\client" />
+      <recent name="D:\IdeaIU-2019_x64\project\xueyuan_parent\service\service_article\src\test\java" />
+      <recent name="D:\IdeaIU-2019_x64\project\xueyuan_parent\service\service_article\src\main\resources" />
+      <recent name="D:\IdeaIU-2019_x64\project\xueyuan_parent\service\service_ocr\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.StaApplication">
+    <configuration name="test" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.edu.test.test" />
+      <module name="service_ocr" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CodeGenerator.run (1)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service_qa" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.edu.test" />
+      <option name="MAIN_CLASS_NAME" value="com.edu.test.CodeGenerator" />
+      <option name="METHOD_NAME" value="run" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CodeGenerator.run" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service_edu" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu.demo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.edu.demo" />
+      <option name="MAIN_CLASS_NAME" value="com.edu.demo.CodeGenerator" />
+      <option name="METHOD_NAME" value="run" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="api_gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.gateway.ApiGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ArticleApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="service_article" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu.articleservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.articleservice.ArticleApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CanalApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="canal_clientedu" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.canal.CanalApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CmsApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_cms" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.educms.CmsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EduApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_edu" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.vod.eduservice.EduApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EduApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_edu" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.eduservice.EduApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MsmApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_msm" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.edumsm.MsmApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OcrApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_ocr" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.ocr.OcrApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrdersApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_order" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.eduorder.OrdersApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrdersApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_order" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="OrdersApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OssApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_oss" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.vod.oss.OssApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OssApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_oss" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.oss.OssApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceAclApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_acl" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.aclservice.ServiceAclApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceQaApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_qa" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.qaservice.ServiceQaApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StaApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_statistics" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.staservice.StaApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UcenterApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="service_ucenter" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu.educenter.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.educenter.UcenterApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VodApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service_vod" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.vod.VodApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="XueyuanParentApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="xueyuan_parent" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu.xueyuan_parent.XueyuanParentApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.UcenterApplication" />
+        <item itemvalue="Spring Boot.ArticleApplication" />
+        <item itemvalue="JUnit.CodeGenerator.run" />
+        <item itemvalue="JUnit.CodeGenerator.run (1)" />
+        <item itemvalue="Application.test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="61577e97-199d-4977-9874-8e3345b8e31a" name="默认更改列表" comment="" />
+      <created>1641454351950</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1641454351950</updated>
+      <workItem from="1641454355315" duration="36658000" />
+      <workItem from="1641991513175" duration="22425000" />
+      <workItem from="1642124599409" duration="9233000" />
+      <workItem from="1642667119268" duration="28000" />
+      <workItem from="1642667547699" duration="643000" />
+      <workItem from="1642671066797" duration="1013000" />
+      <workItem from="1644243811801" duration="1103000" />
+      <workItem from="1644288166293" duration="1493000" />
+      <workItem from="1644408391229" duration="1709000" />
+      <workItem from="1644823955138" duration="199000" />
+      <workItem from="1644826279352" duration="3985000" />
+      <workItem from="1644832607630" duration="622000" />
+      <workItem from="1644849544505" duration="3843000" />
+      <workItem from="1644891301839" duration="67838000" />
+      <workItem from="1645201988759" duration="4677000" />
+      <workItem from="1645243108398" duration="45478000" />
+      <workItem from="1645594996335" duration="17049000" />
+      <workItem from="1645855347399" duration="23144000" />
+      <workItem from="1646011937916" duration="16959000" />
+      <workItem from="1646197291911" duration="19369000" />
+      <workItem from="1646880634413" duration="4651000" />
+      <workItem from="1646977713077" duration="2097000" />
+      <workItem from="1647266172684" duration="688000" />
+      <workItem from="1647484047737" duration="5335000" />
+      <workItem from="1648173503932" duration="25228000" />
+      <workItem from="1648434865196" duration="69019000" />
+      <workItem from="1648906464408" duration="9813000" />
+      <workItem from="1649033985845" duration="9306000" />
+      <workItem from="1649684859393" duration="8958000" />
+      <workItem from="1649732422972" duration="31483000" />
+      <workItem from="1649895516406" duration="114503000" />
+      <workItem from="1650235964360" duration="36751000" />
+      <workItem from="1650423079977" duration="3259000" />
+      <workItem from="1650527650488" duration="14448000" />
+      <workItem from="1650790016715" duration="5182000" />
+      <workItem from="1651325309972" duration="744000" />
+      <workItem from="1651398444664" duration="2409000" />
+      <workItem from="1651920489040" duration="3812000" />
+      <workItem from="1652062703180" duration="31000" />
+      <workItem from="1652089881700" duration="76211000" />
+      <workItem from="1653570396012" duration="5186000" />
+      <workItem from="1653645953434" duration="3890000" />
+      <workItem from="1753760677826" duration="84000" />
+      <workItem from="1757748066557" duration="178000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="361" y="74" key="#Deployment" timestamp="1650237584470">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="74" key="#Deployment/0.0.1536.824@0.0.1536.824" timestamp="1650237584470" />
+    <state x="361" y="74" key="#Inspections" timestamp="1645956990361">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="74" key="#Inspections/0.0.1536.824@0.0.1536.824" timestamp="1645956990361" />
+    <state x="361" y="74" key="#Servers" timestamp="1650237592652">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="74" key="#Servers/0.0.1536.824@0.0.1536.824" timestamp="1650237592652" />
+    <state x="223" y="70" width="1089" height="732" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1650239458116">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="223" y="70" width="1089" height="732" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1536.824@0.0.1536.824" timestamp="1650239458116" />
+    <state x="574" y="121" key="#com.intellij.ide.util.MemberChooser" timestamp="1652404789913">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="574" y="121" key="#com.intellij.ide.util.MemberChooser/0.0.1536.824@0.0.1536.824" timestamp="1652404789913" />
+    <state x="302" y="340" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog" timestamp="1648461272683">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="302" y="340" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog/0.0.1536.824@0.0.1536.824" timestamp="1648461272683" />
+    <state x="531" y="279" width="473" height="271" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1649034860300">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="531" y="279" width="473" height="271" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/0.0.1536.824@0.0.1536.824" timestamp="1649034860300" />
+    <state x="499" y="162" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1650014965673">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="499" y="162" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.1536.824@0.0.1536.824" timestamp="1650014965673" />
+    <state x="361" y="74" width="814" height="723" key="#意向" timestamp="1645243186473">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="74" width="814" height="723" key="#意向/0.0.1536.824@0.0.1536.824" timestamp="1645243186473" />
+    <state x="361" y="74" key="#项目结构" timestamp="1650179113444">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="74" key="#项目结构/0.0.1536.824@0.0.1536.824" timestamp="1650179113444" />
+    <state width="652" height="466" key="DebuggerActiveHint" timestamp="1650367403085">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="652" height="466" key="DebuggerActiveHint/0.0.1536.824@0.0.1536.824" timestamp="1650367403085" />
+    <state x="549" y="170" key="FileChooserDialogImpl" timestamp="1648393543008">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="549" y="170" key="FileChooserDialogImpl/0.0.1536.824@0.0.1536.824" timestamp="1648393543008" />
+    <state width="1493" height="115" key="GridCell.Tab.0.bottom" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.0.bottom/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.0.center" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.0.center/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.0.left" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.0.left/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.0.right" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.0.right/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.1.bottom" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.1.bottom/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.1.center" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.1.center/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.1.left" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.1.left/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="115" key="GridCell.Tab.1.right" timestamp="1653707740047">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="115" key="GridCell.Tab.1.right/0.0.1536.824@0.0.1536.824" timestamp="1653707740047" />
+    <state width="1493" height="305" key="GridCell.Tab.2.bottom" timestamp="1650383987133">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="305" key="GridCell.Tab.2.bottom/0.0.1536.824@0.0.1536.824" timestamp="1650383987133" />
+    <state width="1493" height="305" key="GridCell.Tab.2.center" timestamp="1650383987133">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="305" key="GridCell.Tab.2.center/0.0.1536.824@0.0.1536.824" timestamp="1650383987133" />
+    <state width="1493" height="305" key="GridCell.Tab.2.left" timestamp="1650383987133">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="305" key="GridCell.Tab.2.left/0.0.1536.824@0.0.1536.824" timestamp="1650383987133" />
+    <state width="1493" height="305" key="GridCell.Tab.2.right" timestamp="1650383987133">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="305" key="GridCell.Tab.2.right/0.0.1536.824@0.0.1536.824" timestamp="1650383987133" />
+    <state x="299" y="70" key="Maven.ArtifactSearchDialog" timestamp="1649916276752">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="299" y="70" key="Maven.ArtifactSearchDialog/0.0.1536.824@0.0.1536.824" timestamp="1649916276752" />
+    <state x="423" y="122" key="NewModule_or_Project.wizard" timestamp="1647701638226">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="423" y="122" key="NewModule_or_Project.wizard/0.0.1536.824@0.0.1536.824" timestamp="1647701638226" />
+    <state x="272" y="0" key="SettingsEditor" timestamp="1650237762536">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="272" y="0" key="SettingsEditor/0.0.1536.824@0.0.1536.824" timestamp="1650237762536" />
+    <state x="490" y="154" width="540" height="524" key="StructurePopup" timestamp="1649730378502">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="490" y="154" width="540" height="524" key="StructurePopup/0.0.1536.824@0.0.1536.824" timestamp="1649730378502" />
+    <state width="775" height="419" key="XDebugger.FullValuePopup" timestamp="1650238399511">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="775" height="419" key="XDebugger.FullValuePopup/0.0.1536.824@0.0.1536.824" timestamp="1650238399511" />
+    <state x="479" y="240" key="com.intellij.ide.util.TipDialog" timestamp="1653645953722">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="479" y="240" key="com.intellij.ide.util.TipDialog/0.0.1536.824@0.0.1536.824" timestamp="1653645953722" />
+    <state x="213" y="151" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1648390271851">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="213" y="151" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1536.824@0.0.1536.824" timestamp="1648390271850" />
+    <state x="462" y="44" width="611" height="735" key="find.popup" timestamp="1650175454077">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="462" y="44" width="611" height="735" key="find.popup/0.0.1536.824@0.0.1536.824" timestamp="1650175454077" />
+    <state x="178" y="120" key="new project wizard" timestamp="1650124985571">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="178" y="120" key="new project wizard/0.0.1536.824@0.0.1536.824" timestamp="1650124985571" />
+    <state x="425" y="187" key="run.anything.popup" timestamp="1649036003125">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="425" y="187" key="run.anything.popup/0.0.1536.824@0.0.1536.824" timestamp="1649036003125" />
+    <state x="431" y="145" width="672" height="678" key="search.everywhere.popup" timestamp="1649731670208">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="431" y="145" width="672" height="678" key="search.everywhere.popup/0.0.1536.824@0.0.1536.824" timestamp="1649731670208" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/service/service_edu/src/main/java/com/edu/eduservice/mapper/EduCourseMapper.java</url>
+          <line>21</line>
+          <properties class="com.edu.eduservice.mapper.EduCourseMapper" method="getBaseCourseInfo">
+            <option name="EMULATED" value="true" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/common/spring_security/src/main/java/com/edu/security/filter/TokenLoginFilter.java</url>
+          <line>49</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/common/spring_security/src/main/java/com/edu/security/filter/TokenLoginFilter.java</url>
+          <line>70</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/common/spring_security/src/main/java/com/edu/security/filter/TokenLoginFilter.java</url>
+          <line>88</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/service/service_acl/src/main/java/com/edu/aclservice/service/impl/UserDetailsServiceImpl.java</url>
+          <line>41</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/common/spring_security/src/main/java/com/edu/security/filter/TokenAuthenticationFilter.java</url>
+          <line>69</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

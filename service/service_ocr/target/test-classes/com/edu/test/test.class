@@ -1,0 +1,18 @@
+Êþº¾   4 e
+  ; <
+  ; =
+  > ?
+  @ A	  B C
+ 
+ D
+ E F " $
+  G H
+  ; I
+  J
+ 
+ K
+ L M
+ N O P Q <init> ()V Code LineNumberTable LocalVariableTable this Lcom/edu/test/test; createClient I(Ljava/lang/String;Ljava/lang/String;)Lcom/aliyun/ocr_api20210707/Client; accessKeyId Ljava/lang/String; accessKeySecret config %Lcom/aliyun/teaopenapi/models/Config; 
+Exceptions R MethodParameters main ([Ljava/lang/String;)V args_ [Ljava/lang/String; args Ljava/util/List; client #Lcom/aliyun/ocr_api20210707/Client; recognizeGeneralRequest ;Lcom/aliyun/ocr_api20210707/models/RecognizeGeneralRequest; resp <Lcom/aliyun/ocr_api20210707/models/RecognizeGeneralResponse; s LocalVariableTypeTable $Ljava/util/List<Ljava/lang/String;>; 
+SourceFile 	test.java   #com/aliyun/teaopenapi/models/Config  S T  U T  ocr-api.cn-hangzhou.aliyuncs.com V # !com/aliyun/ocr_api20210707/Client  W X Y Z   ! 9com/aliyun/ocr_api20210707/models/RecognizeGeneralRequest mhttps://online-teach-file.oss-cn-beijing.aliyuncs.com/cms/2019/11/14/297acd3b-b592-4cfb-a446-a28310369675.jpg [ \ ] ^ _ ` a b c d com/edu/test/test java/lang/Object java/lang/Exception setAccessKeyId 9(Ljava/lang/String;)Lcom/aliyun/teaopenapi/models/Config; setAccessKeySecret endpoint ((Lcom/aliyun/teaopenapi/models/Config;)V java/util/Arrays asList %([Ljava/lang/Object;)Ljava/util/List; setUrl O(Ljava/lang/String;)Lcom/aliyun/ocr_api20210707/models/RecognizeGeneralRequest; recognizeGeneral y(Lcom/aliyun/ocr_api20210707/models/RecognizeGeneralRequest;)Lcom/aliyun/ocr_api20210707/models/RecognizeGeneralResponse; com/aliyun/tea/TeaModel buildMap *(Lcom/aliyun/tea/TeaModel;)Ljava/util/Map; com/aliyun/teautil/Common toJSONString &(Ljava/lang/Object;)Ljava/lang/String; !               /     *? ?                        	   !     o     !? Y? ? ? M,? 	? 
+Y,? ?            	                 ! " #     ! $ #    % &  '     ( )   	 "   $   	 * +     ?     2*? L? M? Y? ? N,-? W,-? :? ? :?       "    $  %  &  '  )   * ' + 1 -    >    2 , -    - . /   % 0 1    2 3  '  4 5  1  6 #  7      - . 8  '     ( )    ,    9    :
